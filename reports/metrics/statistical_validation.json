@@ -1,0 +1,5 @@
+{
+  "bootstrap_rows": 40,
+  "paired_test_rows": 180,
+  "note": "Wilcoxon p-values are prioritized because only five paired folds are available."
+}

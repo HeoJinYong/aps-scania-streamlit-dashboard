@@ -1,0 +1,8 @@
+{
+  "n_predictions": 16000,
+  "false_negative_count": 8,
+  "false_positive_count": 592,
+  "uncertain_045_055_count": 71,
+  "false_negative_mean_probability": 0.08723472405,
+  "false_positive_mean_probability": 0.5064926181418918
+}

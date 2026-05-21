@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+data/processed/*.pkl
+models/*.joblib
+reports/metrics/*.npy
+reports/metrics/*predictions.csv
+reports/metrics/false_positive_cases.csv
+reports/metrics/false_negative_cases.csv
+reports/metrics/uncertain_cases.csv

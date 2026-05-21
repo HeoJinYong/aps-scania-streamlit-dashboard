@@ -1,0 +1,11 @@
+{
+  "threshold": 0.04,
+  "false_negative_count": 9,
+  "false_positive_count": 604,
+  "near_threshold_miss_count": 189,
+  "high_margin_miss_count": 191,
+  "false_negative_missing_mean": 17.0,
+  "false_positive_missing_mean": 30.99337748344371,
+  "correct_missing_mean": 13.63534152206408,
+  "label_noise_review_hint": "High-margin false positives and high-margin false negatives should be reviewed first. They are cases where the model was confident against the given label, so sensor anomalies, missingness patterns, or potential label ambiguity may be present."
+}

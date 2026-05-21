@@ -1,0 +1,3 @@
+group,mean_abs_label_gap,mean_missing_gap,median_mannwhitney_p
+top_30_importance,3965377.801925295,0.0567271186440678,0.0
+bottom_30_importance,0.3641338983050849,0.3641338983050849,0.0

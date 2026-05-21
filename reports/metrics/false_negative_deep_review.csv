@@ -1,0 +1,10 @@
+row_id,y_true,y_proba,y_pred,missing_count,error_group,fn_review_type,threshold_gap,missing_pattern_closer_to,label_review_priority,ay_008,bs_000,bk_000,cb_000,ee_007,ay_005,ai_000,ay_006
+3899,1,0.0018517550078452,0,8,false_negative,high_confidence_normal_fn,0.0381482449921548,true_negative_missing_pattern,high,173300.0,54360.0,,223620.0,42360.0,0.0,0.0,0.0
+5071,1,0.0016358274705199,0,14,false_negative,high_confidence_normal_fn,0.0383641725294801,true_negative_missing_pattern,high,6523390.0,17540.0,554980.0,48320.0,399178.0,506.0,0.0,432026.0
+6064,1,0.0337381026595126,0,14,false_negative,near_threshold_fn,0.006261897340487398,true_negative_missing_pattern,medium,41533370.0,155600.0,233880.0,972860.0,4931010.0,0.0,0.0,0.0
+6281,1,0.0346444187174828,0,27,false_negative,near_threshold_fn,0.005355581282517202,true_positive_missing_pattern,medium,39838.0,,,,374900.0,5904.0,22958.0,317998.0
+6603,1,0.0041100029790382,0,8,false_negative,high_confidence_normal_fn,0.0358899970209618,true_negative_missing_pattern,high,2297138.0,257280.0,335100.0,918840.0,871954.0,212.0,0.0,11570.0
+7938,1,0.0307247223817006,0,0,false_negative,near_threshold_fn,0.0092752776182994,true_negative_missing_pattern,medium,13871758.0,194700.0,267000.0,1101720.0,8536414.0,166.0,7010.0,92564.0
+9194,1,0.0173382216000409,0,46,false_negative,middle_confidence_fn,0.0226617783999591,true_positive_missing_pattern,review,0.0,226260.0,224100.0,1204760.0,1754850.0,3854.0,0.0,1785474.0
+9669,1,0.0317901052256032,0,16,false_negative,near_threshold_fn,0.008209894774396799,true_negative_missing_pattern,medium,1316.0,186120.0,492700.0,881540.0,14790.0,0.0,6748.0,860564.0
+15605,1,0.0169241842089697,0,20,false_negative,middle_confidence_fn,0.0230758157910303,true_negative_missing_pattern,review,1176282.0,74060.0,154420.0,574020.0,58126.0,109148.0,2494.0,277778.0

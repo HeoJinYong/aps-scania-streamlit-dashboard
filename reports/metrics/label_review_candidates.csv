@@ -1,0 +1,10 @@
+row_id,y_proba,threshold_gap,fn_review_type,missing_count,missing_pattern_closer_to,label_review_priority
+5071,0.0016358274705199,0.0383641725294801,high_confidence_normal_fn,14,true_negative_missing_pattern,high
+3899,0.0018517550078452,0.0381482449921548,high_confidence_normal_fn,8,true_negative_missing_pattern,high
+6603,0.0041100029790382,0.0358899970209618,high_confidence_normal_fn,8,true_negative_missing_pattern,high
+7938,0.0307247223817006,0.0092752776182994,near_threshold_fn,0,true_negative_missing_pattern,medium
+9669,0.0317901052256032,0.008209894774396799,near_threshold_fn,16,true_negative_missing_pattern,medium
+6064,0.0337381026595126,0.006261897340487398,near_threshold_fn,14,true_negative_missing_pattern,medium
+6281,0.0346444187174828,0.005355581282517202,near_threshold_fn,27,true_positive_missing_pattern,medium
+15605,0.0169241842089697,0.0230758157910303,middle_confidence_fn,20,true_negative_missing_pattern,review
+9194,0.0173382216000409,0.0226617783999591,middle_confidence_fn,46,true_positive_missing_pattern,review

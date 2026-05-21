@@ -1,0 +1,239 @@
+{
+  "config": {
+    "name": "tuned_lightgbm_clipping_regularized",
+    "model_name": "lightgbm",
+    "missing_threshold": 0.9,
+    "missing_indicator": "label_gap",
+    "scaler": "none",
+    "impute_strategy": "median",
+    "clipping": [
+      0.01,
+      0.99
+    ],
+    "sampler": "none",
+    "use_gpu": false,
+    "model_params": {
+      "num_leaves": 15,
+      "min_child_samples": 50,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "n_estimators": 320
+    }
+  },
+  "elapsed_seconds": 63.779940128326416,
+  "gpu_fallback": false,
+  "best_threshold": 0.04,
+  "oof_metrics": {
+    "threshold": 0.04,
+    "precision": 0.3190428713858425,
+    "recall": 0.96,
+    "f1": 0.47892242454477424,
+    "macro_precision": 0.6591705030895277,
+    "macro_recall": 0.962635593220339,
+    "macro_f1": 0.7304562032630675,
+    "micro_precision": 0.9651833333333333,
+    "micro_recall": 0.9651833333333333,
+    "micro_f1": 0.9651833333333333,
+    "pr_auc": 0.8841274614226136,
+    "roc_auc": 0.9858034661016949,
+    "tn": 56951.0,
+    "fp": 2049.0,
+    "fn": 40.0,
+    "tp": 960.0,
+    "cost": 40490.0
+  },
+  "fold_metrics": [
+    {
+      "threshold": 0.5,
+      "precision": 0.6267605633802817,
+      "recall": 0.89,
+      "f1": 0.7355371900826446,
+      "macro_precision": 0.8124413946979934,
+      "macro_recall": 0.9405084745762712,
+      "macro_f1": 0.8650470437570903,
+      "micro_precision": 0.9893333333333333,
+      "micro_recall": 0.9893333333333333,
+      "micro_f1": 0.9893333333333333,
+      "pr_auc": 0.9008267139851284,
+      "roc_auc": 0.9890521186440678,
+      "tn": 11694.0,
+      "fp": 106.0,
+      "fn": 22.0,
+      "tp": 178.0,
+      "cost": 12060.0,
+      "fold": 1
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.6628352490421456,
+      "recall": 0.865,
+      "f1": 0.7505422993492408,
+      "macro_precision": 0.8302676117431531,
+      "macro_recall": 0.928771186440678,
+      "macro_f1": 0.8728283950971107,
+      "micro_precision": 0.9904166666666666,
+      "micro_recall": 0.9904166666666666,
+      "micro_f1": 0.9904166666666666,
+      "pr_auc": 0.8739216573220668,
+      "roc_auc": 0.9854995762711865,
+      "tn": 11712.0,
+      "fp": 88.0,
+      "fn": 27.0,
+      "tp": 173.0,
+      "cost": 14380.0,
+      "fold": 2
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.6148648648648649,
+      "recall": 0.91,
+      "f1": 0.7338709677419355,
+      "macro_precision": 0.8066634645582014,
+      "macro_recall": 0.9501694915254237,
+      "macro_f1": 0.8641274511956785,
+      "micro_precision": 0.989,
+      "micro_recall": 0.989,
+      "micro_f1": 0.989,
+      "pr_auc": 0.8937087131115242,
+      "roc_auc": 0.9882411016949153,
+      "tn": 11686.0,
+      "fp": 114.0,
+      "fn": 18.0,
+      "tp": 182.0,
+      "cost": 10140.0,
+      "fold": 3
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.6344086021505376,
+      "recall": 0.885,
+      "f1": 0.7390396659707724,
+      "macro_precision": 0.8162231561217665,
+      "macro_recall": 0.9381779661016949,
+      "macro_f1": 0.8668626330364044,
+      "micro_precision": 0.9895833333333334,
+      "micro_recall": 0.9895833333333334,
+      "micro_f1": 0.9895833333333334,
+      "pr_auc": 0.8839031113201978,
+      "roc_auc": 0.9837010593220339,
+      "tn": 11698.0,
+      "fp": 102.0,
+      "fn": 23.0,
+      "tp": 177.0,
+      "cost": 12520.0,
+      "fold": 4
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.6470588235294118,
+      "recall": 0.88,
+      "f1": 0.7457627118644068,
+      "macro_precision": 0.8225062194045422,
+      "macro_recall": 0.9359322033898305,
+      "macro_f1": 0.8703312029230228,
+      "micro_precision": 0.99,
+      "micro_recall": 0.99,
+      "micro_f1": 0.99,
+      "pr_auc": 0.8711504926876569,
+      "roc_auc": 0.9828788135593219,
+      "tn": 11704.0,
+      "fp": 96.0,
+      "fn": 24.0,
+      "tp": 176.0,
+      "cost": 12960.0,
+      "fold": 5
+    }
+  ],
+  "fold_summary": [
+    {
+      "metric": "threshold",
+      "mean": 0.5,
+      "std": 0.0
+    },
+    {
+      "metric": "precision",
+      "mean": 0.6371856205934483,
+      "std": 0.018506710684209202
+    },
+    {
+      "metric": "recall",
+      "mean": 0.8859999999999999,
+      "std": 0.01635542723379614
+    },
+    {
+      "metric": "f1",
+      "mean": 0.7409505670018,
+      "std": 0.00703979732845973
+    },
+    {
+      "metric": "macro_precision",
+      "mean": 0.8176203693051314,
+      "std": 0.009119375208511495
+    },
+    {
+      "metric": "macro_recall",
+      "mean": 0.9387118644067798,
+      "std": 0.007767458858694815
+    },
+    {
+      "metric": "macro_f1",
+      "mean": 0.8678393452018615,
+      "std": 0.0036615927164813946
+    },
+    {
+      "metric": "micro_precision",
+      "mean": 0.9896666666666667,
+      "std": 0.000555902669338586
+    },
+    {
+      "metric": "micro_recall",
+      "mean": 0.9896666666666667,
+      "std": 0.000555902669338586
+    },
+    {
+      "metric": "micro_f1",
+      "mean": 0.9896666666666667,
+      "std": 0.000555902669338586
+    },
+    {
+      "metric": "pr_auc",
+      "mean": 0.8847021376853148,
+      "std": 0.01266515538686343
+    },
+    {
+      "metric": "roc_auc",
+      "mean": 0.985874533898305,
+      "std": 0.002717379862003362
+    },
+    {
+      "metric": "tn",
+      "mean": 11698.8,
+      "std": 9.85900603509299
+    },
+    {
+      "metric": "fp",
+      "mean": 101.2,
+      "std": 9.859006035092989
+    },
+    {
+      "metric": "fn",
+      "mean": 22.8,
+      "std": 3.271085446759225
+    },
+    {
+      "metric": "tp",
+      "mean": 177.2,
+      "std": 3.271085446759225
+    },
+    {
+      "metric": "cost",
+      "mean": 12412.0,
+      "std": 1538.739744076301
+    },
+    {
+      "metric": "fold",
+      "mean": 3.0,
+      "std": 1.5811388300841898
+    }
+  ]
+}
